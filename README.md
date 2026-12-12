@@ -73,6 +73,7 @@
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -224,6 +225,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -285,6 +287,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -385,6 +388,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
