@@ -46,6 +46,7 @@
 | [0060-permutation-sequence](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/0060-permutation-sequence/) | Hard |
 | [0067-add-binary](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/0067-add-binary/) | Easy |
 | [0069-sqrtx](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/0069-sqrtx/) | Easy |
+| [0319-bulb-switcher](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/0836-rectangle-overlap/) | Easy |
@@ -755,4 +756,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/UradiSrilekha/Leetcode-solved-problems/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
